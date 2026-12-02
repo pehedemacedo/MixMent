@@ -22,7 +22,7 @@
             lista.innerHTML = `<div class="mm-cart-columns"><span>PRODUTO</span><span>PREÇO</span><span>QUANTIDADE</span><span>TOTAL</span><span></span></div>` + carrinho.map(produto => `
                 <article class="mm-cart-row">
                     <div class="mm-cart-product">
-                        <div class="mm-cart-thumb">${produto.imagem ? `<img src="${escapar(produto.imagem)}" alt="${escapar(produto.alt || produto.nome)}">` : '<i class="bi bi-image"></i>'}</div>
+                        <div class="mm-cart-thumb">${produto.imagem ? `<img src="../${escapar(produto.imagem)}" alt="${escapar(produto.alt || produto.nome)}">` : '<i class="bi bi-image"></i>'}</div>
                         <div class="mm-cart-description"><strong>${escapar(produto.nome)}</strong><small>Cód.: ${escapar(produto.id)}</small></div>
                     </div>
                     <div class="mm-cart-price" data-label="Preço">${dinheiro(produto.preco)}</div>
@@ -61,7 +61,7 @@
             if (!produtos.length) { lista.innerHTML = `<p class="mm-product-empty">${window.MIXMENT_ERRO_CATALOGO ? 'Não foi possível carregar o catálogo. Tente novamente mais tarde.' : 'Ainda não há produtos cadastrados nesta categoria.'}</p>`; return; }
             lista.innerHTML = produtos.map(produto => `
                 <article class="produto" data-produto-id="${escapar(produto.id)}">
-                    ${produto.imagem ? `<img class="mm-product-image" src="${escapar(produto.imagem)}" alt="${escapar(produto.alt || produto.nome)}">` : ''}
+                    ${produto.imagem ? `<img class="mm-product-image" src="../${escapar(produto.imagem)}" alt="${escapar(produto.alt || produto.nome)}">` : ''}
                     <div class="ladin"><p class="fake_botao">Novidade</p><p class="fake_botao_2">Destaque</p></div>
                     <p class="nome_produto">${escapar(produto.nome)}</p><p class="estrelas">☆ ☆ ☆ ☆ ☆</p>
                     <h2>${dinheiro(produto.preco)}</h2><p>${escapar(produto.parcelas)}</p>
