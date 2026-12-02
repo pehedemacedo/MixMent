@@ -506,9 +506,12 @@ main {
 
 .beneficio {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 15px;
-    width: 20%;
+    justify-content: center;
+    text-align: center;
+    gap: 10px;
+    flex: 1;
 }
 
 .beneficio img {
@@ -528,6 +531,8 @@ main {
     color: black;
     font-size: 17px;
 }
+
+
 
 /* TÍTULO */
 .titulo_1 {

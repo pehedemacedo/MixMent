@@ -48,4 +48,6 @@ document.addEventListener("DOMContentLoaded", async () => {
         carregarComponente('[data-componente="navbar"]', "components/navbar.html"),
         carregarComponente('[data-componente="rodape"]', "components/rodape.html")
     ]);
+
+    document.dispatchEvent(new Event("mixment:componentes-carregados"));
 });

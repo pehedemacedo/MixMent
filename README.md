@@ -142,3 +142,25 @@ planejamento, prototipação, documentação, implementação e validação.
 
 Desenvolvido como atividade acadêmica de integração de conhecimentos em
 desenvolvimento de sistemas.
+
+
+## Entregas de loja (front-end)
+
+- `pages/rastrear.html`: consulta de pedidos com histórico demonstrativo. Os pedidos de teste ficam centralizados em `PEDIDOS_MOCK` dentro de `js/loja.js`; substitua a função `consultarPedido()` por uma chamada à API/backend real. A validação de e-mail/CPF deve ser conectada ao mecanismo real de identificação.
+- `pages/minha-conta.html`: estado de visitante com link para o login existente. Não há autenticação nem sessão de usuário implementadas neste repositório.
+- `js/catalogo.js`: fonte única de produtos (`window.MIXMENT_PRODUTOS`). As páginas de categoria usam `data-categoria` para filtrar essa lista. Produtos reais e suas categorias devem ser carregados aqui ou, preferencialmente, por uma API. No momento, somente os três produtos que já apareciam em Jardinagem estão cadastrados; as demais categorias mostram estado vazio até receberem produtos reais.
+- `js/loja.js` e `css/loja.css`: carrinho persistido no `localStorage`, contador compartilhado, painel lateral, remoção de itens e integração dos botões `compra`.
+
+O projeto permanece estático (HTML/CSS/JavaScript). Para produção, pedidos, clientes, autenticação, estoque e preços precisam vir do backend; o `localStorage` e os mocks são apenas demonstração de interface.
+
+## Catálogo de produtos via Excel
+
+O catálogo do site é carregado de `data/produtos.xlsx`, na aba **Produtos**. Para cadastrar ou atualizar itens, edite essa planilha e publique o arquivo atualizado no mesmo caminho (`data/produtos.xlsx`). O site busca a planilha sem cache a cada carregamento.
+
+Colunas obrigatórias: `id`, `categoria`, `nome`, `preco`. Colunas opcionais: `imagem`, `alt`, `parcelas`.
+
+Categorias aceitas atualmente: `jardinagem`, `agricultura`, `construcao`, `ferramentas`, `pecas` e `acessorios`. O valor da coluna `categoria` deve ser exatamente um desses identificadores. Na coluna `imagem`, use um caminho acessível pelo navegador, preferencialmente iniciado por `/assets/`.
+
+A leitura do Excel usa a biblioteca SheetJS carregada por CDN. Portanto, o site precisa ser servido por HTTP/HTTPS (por exemplo, GitHub Pages ou Live Server); abrir os HTML diretamente pelo protocolo `file://` não permite carregar a planilha por `fetch`.
+
+**Importante:** editar o Excel apenas no computador não altera um site já publicado. Depois de editar, é necessário substituir/publicar `data/produtos.xlsx` no servidor. A planilha é a fonte única do catálogo; não edite os produtos em `js/catalogo.js`.
