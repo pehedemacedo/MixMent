@@ -1,1 +1,33 @@
-<!doctype html><html lang="pt-br"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>MixMent | Rastrear pedidos</title><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous"><link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet"><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/jardinagem.css"><link rel="stylesheet" href="../css/loja.css"></head><body><div data-componente="navbar"></div><main class="container py-5 mm-page"><h1>Rastrear pedidos</h1><p>Informe o número do pedido para consultar o andamento.</p><form id="form-rastreio" class="mm-form"><label for="numero-pedido" class="form-label">Número do pedido</label><input id="numero-pedido" class="form-control" required placeholder="Ex.: MM-1001"><label for="identificador-pedido" class="form-label mt-3">E-mail ou CPF (opcional)</label><input id="identificador-pedido" class="form-control" placeholder="E-mail ou CPF"><button class="btn btn-primary mt-3" type="submit">Consultar pedido</button></form><div id="resultado-rastreio" class="mt-4" aria-live="polite"></div></main><div data-componente="rodape"></div><script src="../js/loja.js" defer></script><script src="../js/componentes.js" defer></script></body></html>
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MixMent | Rastrear pedidos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/jardinagem.css">
+    <link rel="stylesheet" href="../css/loja.css">
+</head>
+
+<body>
+    <div data-componente="navbar"></div>
+    <main class="container py-5 mm-page">
+        <h1>Rastrear pedidos</h1>
+        <p>Informe o número do pedido para consultar o andamento.</p>
+        <form id="form-rastreio" class="mm-form"><label for="numero-pedido" class="form-label">Número do
+                pedido</label><input id="numero-pedido" class="form-control" required placeholder="Ex.: MM-1001"><label
+                for="identificador-pedido" class="form-label mt-3">E-mail ou CPF (opcional)</label><input
+                id="identificador-pedido" class="form-control" placeholder="E-mail ou CPF"><button
+                class="btn btn-primary mt-3" type="submit">Consultar pedido</button></form>
+        <div id="resultado-rastreio" class="mt-4" aria-live="polite"></div>
+    </main>
+    <div data-componente="rodape"></div>
+    <script src="../js/loja.js" defer></script>
+    <script src="../js/componentes.js" defer></script>
+</body>
+
+</html>
