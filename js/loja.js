@@ -1,3 +1,8 @@
+/**
+ * Lógica da loja: carrinho persistido no navegador, renderização do catálogo e consulta demonstrativa de rastreamento.
+ * Este arquivo mantém a implementação original; os comentários servem apenas como documentação.
+ */
+
 /* Camada compartilhada da loja: catálogo, carrinho e rastreamento demonstrativo. */
 (() => {
     const STORAGE_KEY = 'mixment-carrinho-v1';
