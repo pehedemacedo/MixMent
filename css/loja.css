@@ -1,3 +1,8 @@
+/*
+ * Estilos visuais dos elementos da loja, incluindo produtos, carrinho, formulários e estados de página.
+ * As regras abaixo organizam a apresentação visual; não alteram o conteúdo nem a lógica da aplicação.
+ */
+
 /* Carrinho lateral e páginas de conta/rastreio */
 .mm-cart{position:relative;border:0;background:transparent}.mm-cart-count{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;border-radius:20px;background:#2b2bd6;color:#fff;font-size:11px;font-weight:700;vertical-align:top}
 .mm-cart-overlay{position:fixed;inset:0;background:rgba(10,18,40,.48);z-index:1998;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}.mm-cart-overlay.aberto{opacity:1;visibility:visible}
