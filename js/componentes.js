@@ -1,3 +1,8 @@
+/**
+ * Carregador de componentes HTML compartilhados: busca navbar e rodapé, insere o conteúdo e ajusta caminhos de recursos.
+ * Este arquivo mantém a implementação original; os comentários servem apenas como documentação.
+ */
+
 
 const scriptAtual = document.currentScript;
 const pastaProjeto = new URL("../", scriptAtual.src);
