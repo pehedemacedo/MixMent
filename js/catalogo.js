@@ -1,3 +1,8 @@
+/**
+ * Catálogo de produtos: lê a planilha Excel, normaliza os dados e disponibiliza a lista global para as páginas da loja.
+ * Este arquivo mantém a implementação original; os comentários servem apenas como documentação.
+ */
+
 /*
  * Catálogo oficial carregado de data/produtos.xlsx.
  * Para atualizar o site: edite a aba "Produtos" no Excel e publique/substitua
